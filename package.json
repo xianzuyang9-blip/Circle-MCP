@@ -79,5 +79,13 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "homepage": "https://github.com/Nith567/Circle-MCP#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nith567/Circle-MCP.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nith567/Circle-MCP/issues"
   }
 }
